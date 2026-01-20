@@ -2,6 +2,7 @@ import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
+import { HorizontalScroller } from "@/components/horizontal-scroller"
 import {
   Building2,
   CheckCircle2,
@@ -60,10 +61,10 @@ export default function HomePage() {
       </section>
 
       {/* Introduction Section */}
-      <section className="py-20 md:py-32 bg-blue-50">
+      <section className="py-10 md:py-16 bg-blue-50">
         <div className="container mx-auto px-4">
           {/* Title above cards */}
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-12 md:mb-16 text-balance text-center text-blue-900">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 md:mb-8 text-balance text-center text-blue-900">
             Who Are We?
           </h2>
 
@@ -73,19 +74,16 @@ export default function HomePage() {
               {/* Card 1 */}
               <div className="bg-blue-100/60 backdrop-blur-sm rounded-2xl p-6 md:p-8 shadow-md hover:shadow-xl transition-all duration-300 hover-lift animate-slide-in-left">
                 <p className="text-sm md:text-base lg:text-lg text-blue-900 leading-relaxed">
-                  VMS Infra Group is a professionally managed construction company offering end-to-end solutions
-                  across the project lifecycle, from concept and design to execution and handover. Backed by
-                  experienced engineers, skilled work force and strong project management systems we consistently
-                  deliver projects that meet the highest standards of quality, durability and compliance.
+                  Professional construction company delivering end-to-end solutions from concept to handover.
+                  Backed by experienced engineers and skilled workforce, we ensure quality, durability, and compliance.
                 </p>
               </div>
 
               {/* Card 2 */}
               <div className="bg-blue-100/60 backdrop-blur-sm rounded-2xl p-6 md:p-8 shadow-md hover:shadow-xl transition-all duration-300 hover-lift animate-slide-in-left animation-delay-200">
                 <p className="text-sm md:text-base lg:text-lg text-blue-900 leading-relaxed">
-                  We don't just build structures; we build the stage for your future.
-                  At VMS Infra Group, we treat your vision as our blueprint, ensuring that every beam placed and
-                  every finish applied reflects our commitment to turning ambitious concepts into enduring landmarks.
+                  We don't just build structures; we build the stage for your future. Your vision is our blueprint,
+                  turning ambitious concepts into enduring landmarks.
                 </p>
               </div>
             </div>
@@ -196,7 +194,7 @@ export default function HomePage() {
         </div>
       </section> */}
 
-      <section className="relative py-16 md:py-24 overflow-hidden">
+      <section className="relative py-8 md:py-12 overflow-hidden">
         {/* 1. Background Image Component */}
         <Image
           src="/images/canvas.png"
@@ -214,136 +212,72 @@ export default function HomePage() {
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-4 text-balance text-white">
             Our Team
           </h2>
-          <p className="text-center text-gray-200 mb-12 max-w-2xl mx-auto text-pretty">
+          <p className="text-center text-gray-200 mb-6 max-w-2xl mx-auto text-pretty">
             Meet the experienced leadership driving innovation and excellence in every project
           </p>
 
-          {/* Horizontal scrolling container */}
-          <div className="relative overflow-hidden">
-            <div className="flex gap-8 animate-scroll">
-              {/* First set of cards */}
-              <Card className="text-center bg-white/95 backdrop-blur-sm hover-lift hover-glow flex-shrink-0 w-80">
-                <CardContent className="pt-6">
-                  <div className="relative w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden bg-primary/10 border-4 border-white shadow-lg">
-                    <Image
-                      src="/professional-construction-ceo-headshot.jpg"
-                      alt="Founder & CEO"
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
-                  <h3 className="text-xl font-bold mb-1">Rajesh Kumar</h3>
-                  <p className="text-primary font-semibold mb-3">Founder & CEO</p>
-                  <p className="text-sm text-muted-foreground leading-relaxed">
-                    With over 25 years of experience in the construction industry, Rajesh has led VMS Infra Group to
-                    become a trusted name in quality construction.
-                  </p>
-                </CardContent>
-              </Card>
+          {/* Grid of 3 cards */}
+          <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            <Card className="text-center bg-white/95 backdrop-blur-sm hover-lift hover-glow animate-fade-in-up">
+              <CardContent className="pt-6">
+                <div className="relative w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden bg-primary/10 border-4 border-white shadow-lg">
+                  <Image
+                    src="/professional-construction-ceo-headshot.jpg"
+                    alt="Founder & CEO"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                <h3 className="text-xl font-bold mb-1">Rajesh Kumar</h3>
+                <p className="text-primary font-semibold mb-3">Founder & CEO</p>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  25+ years leading VMS Infra Group to become a trusted name in quality construction.
+                </p>
+              </CardContent>
+            </Card>
 
-              <Card className="text-center bg-white/95 backdrop-blur-sm hover-lift hover-glow flex-shrink-0 w-80">
-                <CardContent className="pt-6">
-                  <div className="relative w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden bg-primary/10 border-4 border-white shadow-lg">
-                    <Image
-                      src="/professional-construction-president-headshot.jpg"
-                      alt="President"
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
-                  <h3 className="text-xl font-bold mb-1">Priya Sharma</h3>
-                  <p className="text-primary font-semibold mb-3">President</p>
-                  <p className="text-sm text-muted-foreground leading-relaxed">
-                    Priya brings 18 years of expertise in project management. Her strategic leadership ensures
-                    seamless execution of complex projects and client satisfaction.
-                  </p>
-                </CardContent>
-              </Card>
+            <Card className="text-center bg-white/95 backdrop-blur-sm hover-lift hover-glow animate-fade-in-up animation-delay-200">
+              <CardContent className="pt-6">
+                <div className="relative w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden bg-primary/10 border-4 border-white shadow-lg">
+                  <Image
+                    src="/professional-construction-president-headshot.jpg"
+                    alt="President"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                <h3 className="text-xl font-bold mb-1">Priya Sharma</h3>
+                <p className="text-primary font-semibold mb-3">President</p>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  18 years of expertise ensuring seamless execution and client satisfaction.
+                </p>
+              </CardContent>
+            </Card>
 
-              <Card className="text-center bg-white/95 backdrop-blur-sm hover-lift hover-glow flex-shrink-0 w-80">
-                <CardContent className="pt-6">
-                  <div className="relative w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden bg-primary/10 border-4 border-white shadow-lg">
-                    <Image
-                      src="/professional-construction-director-headshot.jpg"
-                      alt="Director"
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
-                  <h3 className="text-xl font-bold mb-1">Amit Patel</h3>
-                  <p className="text-primary font-semibold mb-3">Director</p>
-                  <p className="text-sm text-muted-foreground leading-relaxed">
-                    Amit oversees technical operations with 20 years of structural engineering experience, ensuring
-                    safety and rigorous quality benchmarks.
-                  </p>
-                </CardContent>
-              </Card>
-
-              {/* Duplicate set for infinite scroll */}
-              <Card className="text-center bg-white/95 backdrop-blur-sm hover-lift hover-glow flex-shrink-0 w-80">
-                <CardContent className="pt-6">
-                  <div className="relative w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden bg-primary/10 border-4 border-white shadow-lg">
-                    <Image
-                      src="/professional-construction-ceo-headshot.jpg"
-                      alt="Founder & CEO"
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
-                  <h3 className="text-xl font-bold mb-1">Rajesh Kumar</h3>
-                  <p className="text-primary font-semibold mb-3">Founder & CEO</p>
-                  <p className="text-sm text-muted-foreground leading-relaxed">
-                    With over 25 years of experience in the construction industry, Rajesh has led VMS Infra Group to
-                    become a trusted name in quality construction.
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="text-center bg-white/95 backdrop-blur-sm hover-lift hover-glow flex-shrink-0 w-80">
-                <CardContent className="pt-6">
-                  <div className="relative w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden bg-primary/10 border-4 border-white shadow-lg">
-                    <Image
-                      src="/professional-construction-president-headshot.jpg"
-                      alt="President"
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
-                  <h3 className="text-xl font-bold mb-1">Priya Sharma</h3>
-                  <p className="text-primary font-semibold mb-3">President</p>
-                  <p className="text-sm text-muted-foreground leading-relaxed">
-                    Priya brings 18 years of expertise in project management. Her strategic leadership ensures
-                    seamless execution of complex projects and client satisfaction.
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="text-center bg-white/95 backdrop-blur-sm hover-lift hover-glow flex-shrink-0 w-80">
-                <CardContent className="pt-6">
-                  <div className="relative w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden bg-primary/10 border-4 border-white shadow-lg">
-                    <Image
-                      src="/professional-construction-director-headshot.jpg"
-                      alt="Director"
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
-                  <h3 className="text-xl font-bold mb-1">Amit Patel</h3>
-                  <p className="text-primary font-semibold mb-3">Director</p>
-                  <p className="text-sm text-muted-foreground leading-relaxed">
-                    Amit oversees technical operations with 20 years of structural engineering experience, ensuring
-                    safety and rigorous quality benchmarks.
-                  </p>
-                </CardContent>
-              </Card>
-            </div>
+            <Card className="text-center bg-white/95 backdrop-blur-sm hover-lift hover-glow animate-fade-in-up animation-delay-400">
+              <CardContent className="pt-6">
+                <div className="relative w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden bg-primary/10 border-4 border-white shadow-lg">
+                  <Image
+                    src="/professional-construction-director-headshot.jpg"
+                    alt="Director"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                <h3 className="text-xl font-bold mb-1">Amit Patel</h3>
+                <p className="text-primary font-semibold mb-3">Director</p>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  20 years of structural engineering experience ensuring safety and quality.
+                </p>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
 
       {/* Vision Section */}
-      <section className="py-16 md:py-24">
-        <div className="container mx-auto px-4">
+      <section className="py-2 md:py-2">
+        <div className="container mx-auto px-1">
           <div className="max-w-4xl mx-auto text-center">
             <Building2 className="h-12 w-12 text-primary mx-auto mb-6" />
             <h2 className="text-3xl md:text-4xl font-bold mb-6 text-balance">Our Vision</h2>
@@ -356,27 +290,27 @@ export default function HomePage() {
       </section>
 
       {/* Why Choose Us Section */}
-      <section className="py-16 md:py-24">
+      <section className="py-8 md:py-12">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-balance">Why Choose Us</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-6 text-balance">Why Choose Us</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <Card className="text-center hover-lift animate-fade-in-up">
-              <CardContent className="pt-6">
-                <div className="bg-primary/10 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 animate-float">
-                  <Users className="h-8 w-8 text-primary" />
+              <CardContent className="pt-4 pb-4">
+                <div className="bg-primary/10 rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-2 animate-float">
+                  <Users className="h-6 w-6 text-primary" />
                 </div>
-                <h3 className="text-xl font-bold mb-3">20+ Years of Expertise</h3>
-                <ul className="text-sm text-muted-foreground space-y-2 text-left">
+                <h3 className="text-lg font-bold mb-2">20+ Years of Expertise</h3>
+                <ul className="text-xs text-muted-foreground space-y-1 text-left">
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                    <CheckCircle2 className="h-3 w-3 text-primary mt-0.5 flex-shrink-0" />
                     <span>Industry veterans with proven track record</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                    <CheckCircle2 className="h-3 w-3 text-primary mt-0.5 flex-shrink-0" />
                     <span>Deep knowledge of construction best practices</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                    <CheckCircle2 className="h-3 w-3 text-primary mt-0.5 flex-shrink-0" />
                     <span>Experienced team of engineers and craftsmen</span>
                   </li>
                 </ul>
@@ -384,22 +318,22 @@ export default function HomePage() {
             </Card>
 
             <Card className="text-center hover-lift animate-fade-in-up animation-delay-200">
-              <CardContent className="pt-6">
-                <div className="bg-primary/10 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 animate-float animation-delay-100">
-                  <Building2 className="h-8 w-8 text-primary" />
+              <CardContent className="pt-4 pb-4">
+                <div className="bg-primary/10 rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-2 animate-float animation-delay-100">
+                  <Building2 className="h-6 w-6 text-primary" />
                 </div>
-                <h3 className="text-xl font-bold mb-3">150+ Successful Projects</h3>
-                <ul className="text-sm text-muted-foreground space-y-2 text-left">
+                <h3 className="text-lg font-bold mb-2">150+ Successful Projects</h3>
+                <ul className="text-xs text-muted-foreground space-y-1 text-left">
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                    <CheckCircle2 className="h-3 w-3 text-primary mt-0.5 flex-shrink-0" />
                     <span>Diverse portfolio across residential and commercial</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                    <CheckCircle2 className="h-3 w-3 text-primary mt-0.5 flex-shrink-0" />
                     <span>100% client satisfaction rate</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                    <CheckCircle2 className="h-3 w-3 text-primary mt-0.5 flex-shrink-0" />
                     <span>Award-winning construction excellence</span>
                   </li>
                 </ul>
@@ -407,22 +341,22 @@ export default function HomePage() {
             </Card>
 
             <Card className="text-center hover-lift animate-fade-in-up animation-delay-400">
-              <CardContent className="pt-6">
-                <div className="bg-primary/10 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 animate-float animation-delay-200">
-                  <FileText className="h-8 w-8 text-primary" />
+              <CardContent className="pt-4 pb-4">
+                <div className="bg-primary/10 rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-2 animate-float animation-delay-200">
+                  <FileText className="h-6 w-6 text-primary" />
                 </div>
-                <h3 className="text-xl font-bold mb-3">Transparent Quotation</h3>
-                <ul className="text-sm text-muted-foreground space-y-2 text-left">
+                <h3 className="text-lg font-bold mb-2">Transparent Quotation</h3>
+                <ul className="text-xs text-muted-foreground space-y-1 text-left">
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 shrink-0" />
+                    <CheckCircle2 className="h-3 w-3 text-primary mt-0.5 shrink-0" />
                     <span>Detailed breakdown of all costs</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 shrink-0" />
+                    <CheckCircle2 className="h-3 w-3 text-primary mt-0.5 shrink-0" />
                     <span>No hidden charges or surprises</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 shrink-0" />
+                    <CheckCircle2 className="h-3 w-3 text-primary mt-0.5 shrink-0" />
                     <span>Clear communication at every stage</span>
                   </li>
                 </ul>
@@ -430,22 +364,22 @@ export default function HomePage() {
             </Card>
 
             <Card className="text-center hover-lift animate-fade-in-up animation-delay-600">
-              <CardContent className="pt-6">
-                <div className="bg-primary/10 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 animate-float animation-delay-300">
-                  <Clock className="h-8 w-8 text-primary" />
+              <CardContent className="pt-4 pb-4">
+                <div className="bg-primary/10 rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-2 animate-float animation-delay-300">
+                  <Clock className="h-6 w-6 text-primary" />
                 </div>
-                <h3 className="text-xl font-bold mb-3">Timely Delivery</h3>
-                <ul className="text-sm text-muted-foreground space-y-2 text-left">
+                <h3 className="text-lg font-bold mb-2">Timely Delivery</h3>
+                <ul className="text-xs text-muted-foreground space-y-1 text-left">
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                    <CheckCircle2 className="h-3 w-3 text-primary mt-0.5 flex-shrink-0" />
                     <span>Strict adherence to project timelines</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                    <CheckCircle2 className="h-3 w-3 text-primary mt-0.5 flex-shrink-0" />
                     <span>Efficient project management systems</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                    <CheckCircle2 className="h-3 w-3 text-primary mt-0.5 flex-shrink-0" />
                     <span>On-time handover guaranteed</span>
                   </li>
                 </ul>
@@ -455,350 +389,307 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Our Commitment Section */}
-      <section className="py-16 md:py-24 bg-secondary">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-balance">Our Commitment</h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
-            <Card className="hover-lift hover-glow animate-fade-in-up">
-              <CardContent className="pt-6">
-                <div className="gradient-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 shadow-lg animate-float">
-                  <HardHat className="h-9 w-9 text-white" />
-                </div>
-                <h3 className="text-xl font-bold mb-3">Safety First</h3>
-                <p className="text-muted-foreground text-sm">
-                  Uncompromising commitment to safety standards, ensuring secure work environments for our team and
-                  clients.
-                </p>
-              </CardContent>
-            </Card>
 
-            <Card className="hover-lift hover-glow animate-fade-in-up animation-delay-200">
-              <CardContent className="pt-6">
-                <div className="gradient-secondary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 shadow-lg animate-float animation-delay-100">
-                  <Hammer className="h-9 w-9 text-white" />
-                </div>
-                <h3 className="text-xl font-bold mb-3">Quality Assurance</h3>
-                <p className="text-muted-foreground text-sm">
-                  Superior craftsmanship and rigorous quality control at every stage to ensure lasting durability.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="hover-lift hover-glow animate-fade-in-up animation-delay-400">
-              <CardContent className="pt-6">
-                <div className="gradient-accent rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 shadow-lg animate-float animation-delay-200">
-                  <Hammer className="h-9 w-9 text-white" />
-                </div>
-                <h3 className="text-xl font-bold mb-3">Financing Plans</h3>
-                <p className="text-muted-foreground text-sm">
-                  Fast-Track Project Kickoff with Milestone-Aligned Payments and Zero-Delay Momentum.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="hover-lift hover-glow animate-fade-in-up animation-delay-600">
-              <CardContent className="pt-6">
-                <div className="gradient-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 shadow-lg animate-float animation-delay-300">
-                  <CheckCircle2 className="h-9 w-9 text-white" />
-                </div>
-                <h3 className="text-xl font-bold mb-3">Compliance</h3>
-                <p className="text-muted-foreground text-sm">
-                  Full adherence to building codes, regulations, and industry standards for peace of mind.
-                </p>
-              </CardContent>
-            </Card>
-          </div>
-          <div className="mt-12 grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-            <div className="relative h-64 rounded-lg overflow-hidden hover-scale animate-fade-in-up shadow-lg">
-              <Image src="/images/8.png" alt="Construction site management" fill className="object-cover" />
-            </div>
-            <div className="relative h-64 rounded-lg overflow-hidden hover-scale animate-fade-in-up animation-delay-200 shadow-lg">
-              <Image src="/images/2.png" alt="Quality construction work" fill className="object-cover" />
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* Our Services Section */}
-      <section className="py-16 md:py-24">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-4 text-balance">Our Services</h2>
-          <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto text-pretty">
-            Comprehensive construction solutions tailored to your needs
-          </p>
-
-          {/* Interiors */}
-          <div className="mb-16">
-            <div className="flex items-center gap-3 mb-6">
-              <Home className="h-8 w-8 text-primary" />
-              <h3 className="text-2xl md:text-3xl font-bold">Interiors</h3>
-            </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              <Card className="overflow-hidden hover-lift animate-fade-in-up">
-                <div className="relative h-48">
-                  <Image src="/images/interior-1.png" alt="Kitchen design" fill className="object-cover" />
-                </div>
-                <CardContent className="pt-4">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Lightbulb className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Kitchen Design & Renovation</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Modern kitchen layouts with premium fittings and efficient space utilization
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="overflow-hidden hover-lift animate-fade-in-up animation-delay-100">
-                <div className="relative h-48">
-                  <Image src="/images/interior-2.png" alt="Electrical work" fill className="object-cover" />
-                </div>
-                <CardContent className="pt-4">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Lightbulb className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Electrical & Lighting</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Complete electrical solutions with modern lighting fixtures and energy-efficient designs
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="overflow-hidden hover-lift animate-fade-in-up animation-delay-200">
-                <div className="relative h-48">
-                  <Image src="/images/interior-3.png" alt="Flooring" fill className="object-cover" />
-                </div>
-                <CardContent className="pt-4">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Layers className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Flooring Solutions</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Tiles, hardwood, marble, and engineered flooring installation with precision
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="overflow-hidden hover-lift animate-fade-in-up animation-delay-300">
-                <div className="relative h-48">
-                  <Image src="/images/interior-4.png" alt="Painting & Wall Finishing" fill className="object-cover" />
-                </div>
-                <CardContent className="pt-6">
-                  <div className="flex items-center gap-2 mb-2">
-                    <PaintBucket className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Painting & Wall Finishing</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Professional painting services, texture finishes, and decorative wall treatments
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="overflow-hidden hover-lift animate-fade-in-up animation-delay-400">
-                <div className="relative h-48">
-                  <Image src="/images/interior-5.png" alt="False Ceiling & Partition" fill className="object-cover" />
-                </div>
-                <CardContent className="pt-6">
-                  <div className="flex items-center gap-2 mb-2">
-                    <PanelTop className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">False Ceiling & Partition</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Gypsum board, POP, and grid false ceiling with modern partition solutions
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="overflow-hidden hover-lift animate-fade-in-up animation-delay-500">
-                <div className="relative h-48">
-                  <Image src="/images/interior-6.png" alt="Plumbing & Sanitary" fill className="object-cover" />
-                </div>
-                <CardContent className="pt-6">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Wrench className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Plumbing & Sanitary</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Complete plumbing installations, bathroom fittings, and water supply systems
-                  </p>
-                </CardContent>
-              </Card>
-            </div>
+      <div className="container mx-auto px-4 py-8 md:py-12">
+        {/* Interiors */}
+        <div className="mb-8">
+          <div className="flex items-center gap-3 mb-6">
+            <Home className="h-8 w-8 text-primary" />
+            <h3 className="text-2xl md:text-3xl font-bold">Interiors</h3>
           </div>
-
-          {/* Redevelopment */}
-          <div className="mb-16">
-            <div className="flex items-center gap-3 mb-6">
-              <Hammer className="h-8 w-8 text-primary" />
-              <h3 className="text-2xl md:text-3xl font-bold">Redevelopment</h3>
-            </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              <Card className="overflow-hidden hover-lift animate-fade-in-up">
-                <div className="relative h-48">
-                  <Image src="/images/5.png" alt="Renovation" fill className="object-cover" />
+          <HorizontalScroller itemsPerView={3}>
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/interior-1.png" alt="Kitchen design" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Lightbulb className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Kitchen Design & Renovation</h4>
                 </div>
-                <CardContent className="pt-4">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Building2 className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Complete Renovation</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Full property makeovers transforming old spaces into modern living areas
-                  </p>
-                </CardContent>
-              </Card>
+                <p className="text-sm text-muted-foreground">
+                  Modern kitchen layouts with premium fittings and efficient space utilization
+                </p>
+              </CardContent>
+            </Card>
 
-              <Card className="hover-lift animate-fade-in-up animation-delay-100">
-                <CardContent className="pt-6">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Layers className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Structural Modifications</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Safe and compliant structural alterations including wall removal and additions
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="hover-lift animate-fade-in-up animation-delay-200">
-                <CardContent className="pt-6">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Home className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Heritage Restoration</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Careful restoration of heritage buildings preserving architectural character
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="hover-lift animate-fade-in-up animation-delay-300">
-                <CardContent className="pt-6">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Wrench className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Facade Upgrades</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Modern exterior improvements including cladding, painting, and weatherproofing
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="hover-lift animate-fade-in-up animation-delay-400">
-                <CardContent className="pt-6">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Building2 className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Space Optimization</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Intelligent redesign to maximize usable space and improve functionality
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="hover-lift animate-fade-in-up animation-delay-500">
-                <CardContent className="pt-6">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Hammer className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Demolition & Rebuild</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Safe demolition services with eco-friendly disposal and rebuild planning
-                  </p>
-                </CardContent>
-              </Card>
-            </div>
-          </div>
-
-          {/* Structural Work */}
-          <div>
-            <div className="flex items-center gap-3 mb-6">
-              <Building2 className="h-8 w-8 text-primary" />
-              <h3 className="text-2xl md:text-3xl font-bold">Structural Work</h3>
-            </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              <Card className="overflow-hidden hover-lift animate-fade-in-up">
-                <div className="relative h-48">
-                  <Image src="/images/8.png" alt="Structural construction" fill className="object-cover" />
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/interior-2.png" alt="Electrical work" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Lightbulb className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Electrical & Lighting</h4>
                 </div>
-                <CardContent className="pt-4">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Building2 className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Foundation & RCC Work</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Strong foundation systems and reinforced concrete construction for durability
-                  </p>
-                </CardContent>
-              </Card>
+                <p className="text-sm text-muted-foreground">
+                  Complete electrical solutions with modern lighting fixtures and energy-efficient designs
+                </p>
+              </CardContent>
+            </Card>
 
-              <Card className="overflow-hidden hover-lift animate-fade-in-up animation-delay-100">
-                <div className="relative h-48">
-                  <Image src="/images/2.png" alt="Ceiling work" fill className="object-cover" />
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/interior-3.png" alt="Flooring" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Layers className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Flooring Solutions</h4>
                 </div>
-                <CardContent className="pt-4">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Layers className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Masonry & Brickwork</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Expert masonry services including load-bearing and partition walls
-                  </p>
-                </CardContent>
-              </Card>
+                <p className="text-sm text-muted-foreground">
+                  Tiles, hardwood, marble, and engineered flooring installation with precision
+                </p>
+              </CardContent>
+            </Card>
 
-              <Card className="hover-lift animate-fade-in-up animation-delay-200">
-                <CardContent className="pt-6">
-                  <div className="flex items-center gap-2 mb-2">
-                    <HardHat className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Steel Fabrication</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Custom steel structures, beams, columns, and framework construction
-                  </p>
-                </CardContent>
-              </Card>
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/interior-4.png" alt="Painting & Wall Finishing" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <PaintBucket className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Painting & Wall Finishing</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Professional painting services, texture finishes, and decorative wall treatments
+                </p>
+              </CardContent>
+            </Card>
 
-              <Card className="hover-lift animate-fade-in-up animation-delay-300">
-                <CardContent className="pt-6">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Drill className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Concrete Casting</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    High-quality concrete pouring for slabs, beams, and columns with proper curing
-                  </p>
-                </CardContent>
-              </Card>
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/interior-5.png" alt="False Ceiling & Partition" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <PanelTop className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">False Ceiling & Partition</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Gypsum board, POP, and grid false ceiling with modern partition solutions
+                </p>
+              </CardContent>
+            </Card>
 
-              <Card className="hover-lift animate-fade-in-up animation-delay-400">
-                <CardContent className="pt-6">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Building2 className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">High-Rise Construction</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Multi-story building construction with advanced engineering techniques
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="hover-lift animate-fade-in-up animation-delay-500">
-                <CardContent className="pt-6">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Hammer className="h-5 w-5 text-primary" />
-                    <h4 className="font-bold">Structural Repairs</h4>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Crack repair, waterproofing, and structural strengthening services
-                  </p>
-                </CardContent>
-              </Card>
-            </div>
-          </div>
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/interior-6.png" alt="Plumbing & Sanitary" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Wrench className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Plumbing & Sanitary</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Complete plumbing installations, bathroom fittings, and water supply systems
+                </p>
+              </CardContent>
+            </Card>
+          </HorizontalScroller>
         </div>
-      </section>
+
+        {/* Redevelopment */}
+        <div className="mb-8">
+          <div className="flex items-center gap-3 mb-6">
+            <Hammer className="h-8 w-8 text-primary" />
+            <h3 className="text-2xl md:text-3xl font-bold">Redevelopment</h3>
+          </div>
+          <HorizontalScroller itemsPerView={3}>
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/5.png" alt="Renovation" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Building2 className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Complete Renovation</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Full property makeovers transforming old spaces into modern living areas
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/redevelopment-2.png" alt="Structural Modifications" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Layers className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Structural Modifications</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Safe and compliant structural alterations including wall removal and additions
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/redevelopment-3.png" alt="Heritage Restoration" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Home className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Heritage Restoration</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Careful restoration of heritage buildings preserving architectural character
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/redevelopment-4.png" alt="Facade Upgrades" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Wrench className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Facade Upgrades</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Modern exterior improvements including cladding, painting, and weatherproofing
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/redevelopment-5.png" alt="Space Optimization" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Building2 className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Space Optimization</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Intelligent redesign to maximize usable space and improve functionality
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/redevelopment-6.png" alt="Demolition & Rebuild" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Hammer className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Demolition & Rebuild</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Safe demolition services with eco-friendly disposal and rebuild planning
+                </p>
+              </CardContent>
+            </Card>
+          </HorizontalScroller>
+        </div>
+
+        {/* Structural Work */}
+        <div>
+          <div className="flex items-center gap-3 mb-6">
+            <Building2 className="h-8 w-8 text-primary" />
+            <h3 className="text-2xl md:text-3xl font-bold">Structural Work</h3>
+          </div>
+          <HorizontalScroller itemsPerView={3}>
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/8.png" alt="Structural construction" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Building2 className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Foundation & RCC Work</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Strong foundation systems and reinforced concrete construction for durability
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/2.png" alt="Ceiling work" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Layers className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Masonry & Brickwork</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Expert masonry services including load-bearing and partition walls
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/structural-3.png" alt="Steel Fabrication" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <HardHat className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Steel Fabrication</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Custom steel structures, beams, columns, and framework construction
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/structural-4.png" alt="Concrete Casting" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Drill className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Concrete Casting</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  High-quality concrete pouring for slabs, beams, and columns with proper curing
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/structural-5.png" alt="High-Rise Construction" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Building2 className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">High-Rise Construction</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Multi-story building construction with advanced engineering techniques
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="overflow-hidden hover-lift animate-fade-in-up flex-shrink-0 w-80">
+              <div className="relative h-48">
+                <Image src="/images/structural-6.png" alt="Structural Repairs" fill className="object-cover" />
+              </div>
+              <CardContent className="pt-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <Hammer className="h-5 w-5 text-primary" />
+                  <h4 className="font-bold">Structural Repairs</h4>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Crack repair, waterproofing, and structural strengthening services
+                </p>
+              </CardContent>
+            </Card>
+          </HorizontalScroller>
+        </div>
+      </div>
 
       {/* CTA Section */}
       <section className="py-16 md:py-24 bg-primary text-primary-foreground">
